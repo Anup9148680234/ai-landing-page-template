@@ -94,7 +94,7 @@ export default function App() {
         </div>
 
         <nav className="sidebar-anim flex flex-col space-y-6 mb-auto lg:mt-6">
-          {['Core Systems', 'Neural Models', 'Compute Grid', 'Research Data', 'Node Contact'].map((link, idx) => (
+          {['Core Systems', 'Neural Models', 'Compute Grid', 'Research Data', 'Node Contact'].map((link) => (
             <a key={link} href="#" className="font-grotesk text-sm uppercase text-cream/70 hover:text-neon transition-colors flex items-center group">
                <span className="w-4 h-[2px] bg-neon/50 mr-4 group-hover:w-8 transition-all"></span>
                {link}
