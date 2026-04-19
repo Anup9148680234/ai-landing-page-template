@@ -1,10 +1,12 @@
 import { useRef } from 'react';
-import { Mail, Twitter, Github, ChevronRight, Terminal, Activity, Database, ShieldAlert } from 'lucide-react';
+import { Mail,X, Folder, ChevronRight, Terminal, Activity, Database, ShieldAlert } from 'lucide-react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 import './App.css'
+
+
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -114,7 +116,7 @@ export default function App() {
         </div>
 
         <div className="sidebar-anim flex justify-center lg:justify-start space-x-4 mt-8 lg:mt-auto pt-6 border-t border-white/5">
-          {[Mail, Twitter, Github].map((Icon, i) => (
+          {[Mail, X, Folder].map((Icon, i) => (
             <a key={i} href="#" className="w-10 h-10 flex items-center justify-center border border-white/10 hover:border-neon hover:text-neon transition-all bg-background/50 rounded-sm">
               <Icon className="w-4 h-4" />
             </a>
@@ -147,7 +149,7 @@ export default function App() {
                 <div className="overflow-hidden"><div className="hero-word">REDEFINED.</div></div>
              </h2>
 
-             <p className="mt-8 text-cream/70 max-w-lg hero-word text-sm sm:text-base leading-relaxed border-l-2 border-neon/50 pl-4">
+             <p className=" bg-neon/30 text-black mt-32 max-w-lg hero-word text-sm sm:text-base leading-relaxed border-l-2 border-neon/50 pl-4">
                Aethon.AI unifies distributed nodes into a singular, highly efficient neural processing entity. 
                We build systems that learn, adapt, and outpace logical bounds.
              </p>
@@ -156,7 +158,7 @@ export default function App() {
                <button className="cyber-panel px-8 py-4 font-mono text-neon font-bold text-sm tracking-widest hover:bg-neon/10 transition-colors uppercase flex items-center justify-center sm:justify-start">
                  Initialize <ChevronRight className="ml-2 w-4 h-4" />
                </button>
-               <button className="border border-white/20 px-8 py-4 font-mono text-white text-sm tracking-widest hover:bg-white/5 transition-colors uppercase flex items-center justify-center sm:justify-start">
+               <button className="bg-gray-500/70 border border-white px-8 py-4 font-mono text-white text-sm tracking-widest hover:bg-white/5 transition-colors uppercase flex items-center justify-center sm:justify-start">
                  View Docs
                </button>
              </div>
@@ -264,7 +266,7 @@ export default function App() {
 
         {/* SECTION 4: CTA */}
         <section className="scroll-section w-full p-6 sm:p-12 lg:p-24 relative overflow-hidden bg-black flex items-center justify-center min-h-[60vh]">
-          <div className="absolute inset-0 opacity-20 pointer-events-none">
+          <div className="absolute inset-0 opacity-60 pointer-events-none">
             <video 
               autoPlay loop muted playsInline 
               className="w-full h-full object-cover"
